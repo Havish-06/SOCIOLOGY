@@ -45,5 +45,5 @@ result is now **sanctity**: Durkheim's sacred, coded with a published scheme, is
 
 ## To check
 
-Every row is borderline on at least one field except latent_2025 and kamra_2025; owners check their six rows.
+Havish checked the key calls in 7 cases on 29 Nov (bharti, more_2026, virli, fernandes_2024, rangeela, fernandes_2025, parithabangal) and agreed; the other 17 rows are AI-coded only (`human_check` column).
 Open decision: a `none` value for diffuse sanction (rangeela_2021 had no public sanction at all).
