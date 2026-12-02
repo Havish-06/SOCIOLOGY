@@ -1,0 +1,649 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{pdflscape}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage[colorlinks=true,hypertexnames=false,linkcolor=blue!55!black,urlcolor=blue!55!black,citecolor=blue!55!black]{hyperref}
+\usepackage{titlesec}
+
+\onehalfspacing
+\setlength{\parskip}{0pt}
+
+% Section headings in the style "1. ABSTRACT" and "3.1 Title"
+\titleformat{\section}{\normalfont\large\bfseries\raggedright}{}{0pt}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{1.2em}{0.4em}
+\titlespacing*{\subsection}{0pt}{1em}{0.3em}
+
+% Citations: every in-text citation is a hyperlink to its reference entry
+\newcommand{\cit}[2]{\hyperlink{#1}{#2}}
+\newcommand{\refentry}[2]{\par\noindent\hangindent=2em\hangafter=1\hypertarget{#1}{}#2\par\vspace{0.6em}}
+
+\newcommand{\tablecaption}[1]{\par\noindent\textbf{#1}\par\vspace{0.3em}}
+\renewcommand{\arraystretch}{1.25}
+
+\newcommand{\casefile}[2]{\href{https://github.com/Havish-06/SOCIOLOGY/blob/main/independent_analysis/cases/#1.md}{#2}}
+
+\begin{document}
+
+%==================== TITLE PAGE ====================
+\begin{titlepage}
+\centering
+\vspace*{2.5in}
+{\Large\bfseries Laughter Under Scrutiny\par}
+\vspace{0.6em}
+{\large Joke Topics, Public Backlash and Escalation in Indian Stand-up Comedy\par}
+\vspace{3em}
+{\large Team K\par}
+\vspace{0.5em}
+\begin{tabular}{ll}
+Sri Pranavadarsh Tadepalli & 2024102028\\
+Somisetty Venkata Sai Yogansh & 2024101006\\
+Siddhant Gudwani & 2024102042\\
+Havish Balaga & 2024101092\\
+\end{tabular}
+\vspace{2em}
+
+\end{titlepage}
+
+\setcounter{page}{1}
+
+%==================== 1. ABSTRACT ====================
+\section{1.\ ABSTRACT}
+Why do some jokes end in police cases, arrests and vandalised venues while others fade after a week of angry posts? Studies of humour scandals have examined single episodes, and research on India's politics of ``hurt sentiments'' has focused on law rather than comedy. Using a structured, focused comparison, we compare 24 controversies involving Indian comedians from 2018 to 2026, drawing on news and legal records and transcripts of the full performances. The topic of a joke did not decide its fate: jokes about sex and parents, caste, and violence against women each ended in opposite ways. What mattered was what a joke violated and who could act on it. Jokes that profaned another group's sacred, or mocked a governing office-holder, escalated in 11 of 13 cases, against 5 of 11 otherwise (16 of 24 overall). The form of escalation depended on who took offence: governing parties combined police and street action, statutory commissions used the law, and those without local power turned to threats. Live audiences laughed at jokes that online publics later punished. We argue that comedy controversies in India turn less on offence than on access to sanction, and that the punishment lies in the legal process rather than in any verdict.
+
+\clearpage
+%==================== 2. INTRODUCTION ====================
+\section{2.\ INTRODUCTION}
+On 23 March 2025, Kunal Kamra uploaded a special with a parody song calling an unnamed ``leader from Thane'' a \emph{gaddar}, a traitor; the target was plainly Maharashtra's Deputy Chief Minister, Eknath Shinde. That night workers of Shinde's party vandalised the venue where it was recorded. The next day the municipal corporation demolished part of it, and a party legislator filed the first of several police cases. A few months earlier, Kapil Sharma had asked the director Atlee a question on television widely read as a jibe at his looks; there was anger online for a few days, and nothing more. In 2021, Munawar Faruqui spent 37 days in custody in Indore over jokes about Hindu deities that, by most accounts, he never told. (The sources for these and all other case facts are listed in the case files linked from Appendix A.)
+
+Episodes like these recur as Indian stand-up has moved from small clubs to YouTube channels with millions of subscribers, and their endings vary widely. Some cost a comedian a bad week online; others bring police cases in several states, commission summons, cancelled tours, assault or jail. This report asks why.
+
+A joke controversy shows what a society holds sacred, who may defend it, and through which institutions punishment is delivered (\cit{durkheim}{Durkheim [1912] 1995}; \cit{becker}{Becker 1963}). India adds three features that European studies of humour scandals rarely face: many sacreds held by different groups; laws that protect religious and communal feelings (\cit{nair}{Nair 2023}); and parties whose workers can act on the street as well as through the police.
+
+\textbf{Argument.} The topic of a joke explains little: jokes about the same subject ended in opposite ways. What predicts escalation is what the joke violated, judged before anyone reacted. Every joke that profaned another group's sacred escalated, while mocking a ruler mattered less in itself than where the joke was told. Whether a controversy then ended in court, on the street or nowhere depended on whether those offended could reach a means of sanction: a governing party's police, a statutory commission, a protective law, or only their own capacity for threat. We therefore read comedy controversies in India as contests over access to sanction rather than simple responses to offence. Since no case ended in a conviction, the punishment, where it came, was the process itself.
+
+\textbf{Contribution.} First, we move the study of humour scandals from single cases (\cit{kuipers}{Kuipers 2011}) to a structured comparison of 24, which lets us ask why some escalate and others do not. Second, we connect Durkheim's sacred to Radcliffe-Brown's (\cit{radcliffe}{1934}) organised and diffuse sanctions: the same violation is punished differently depending on who holds the means to punish. Third, we document a gap between the live room, which grants the comedian a licence to play, and the online public, which does not.
+
+\clearpage
+%==================== 3. LITERATURE REVIEW ====================
+\section{3.\ LITERATURE REVIEW AND THEORETICAL FRAMEWORK}
+\subsection{3.1 Previous Research on Humour Controversies}
+Controversies over humour have mostly been studied one at a time. Kuipers (\cit{kuipers}{2011}) reads the Danish cartoon affair as a ``humour scandal'' that exposes who has the power to define a joke as an insult. In India, work on ``hurt sentiments'' has examined the law and politics of offence, showing how such claims are used to restrict speech, mainly by majorities (\cit{nair}{Nair 2023}). No study compares many comedy controversies to ask why some end in police cases or violence while others fade. Single cases cannot answer this, because they leave out the controversies that came to nothing.
+
+\subsection{3.2 The Indian Context: Comedy, Offence and Law}
+Indian stand-up grew rapidly in the 2010s, first in English-language clubs in Mumbai, Delhi and Bengaluru and then, through YouTube, in Hindi and regional languages. Performances now circulate as clips cut, captioned and re-uploaded by others, which changes who sees a joke and in what frame.
+
+The legal environment is dense. Section 295A of the Indian Penal Code (now Section 299 of the Bharatiya Nyaya Sanhita) punishes deliberate insults to religious feelings, and other provisions cover enmity between groups, obscenity, and insults to Scheduled Castes and Tribes. A complaint can be filed at any police station, and once the police register it as a First Information Report (FIR), the record that opens a criminal case, it has to be answered there; one joke can therefore produce cases in several states. Statutory bodies such as the National Commission for Women (NCW) can summon individuals, and advocacy groups can go straight to the courts. Section 6.6 shows which of these tools were used in our cases, and by whom.
+
+Our period also includes a wave of scrutiny. In February 2025, a crude question on the online show \emph{India's Got Latent} led to police cases in several states, NCW summons and a Supreme Court hearing, followed by further controversies. We use this wave to test whether escalation simply reflects a stricter climate.
+
+\subsection{3.3 The Sacred and Its Violation}
+For Durkheim (\cit{durkheim}{[1912] 1995, 44}), sacred things are ``set apart and forbidden'' and held collectively; profaning them provokes a collective reaction, and punishing the offender reaffirms the group. The sacred need not be religious: nations, families, heroes and the memory of collective suffering can be set apart in the same way. Moral Foundations Theory offers a codable version, distinguishing violations of care, fairness, loyalty, authority and sanctity, the last covering what a group treats as pure or holy (\cit{graham}{Graham, Haidt, and Nosek 2009}). Moral Foundations Theory comes from psychology, but we use it only as a published, codable scheme for what a joke violates. Its sanctity foundation is narrower than Durkheim's sacred: it covers the holy and the pure, while nations fall under loyalty and revered leaders and heroes under authority. We return to this difference in Sections 6.9 and 7.
+
+A joke is a particular kind of violation. Benign violation theory holds that we laugh when something is wrong but feels safe (\cit{mcgraw2010}{McGraw and Warren 2010}), and that it stops feeling safe when it is close to us (\cit{mcgraw2012}{McGraw et al.\ 2012}). Our first expectation follows: jokes that profane the sacred of a group other than the comedian's own should be more likely to escalate, since for that group the violation is close, while self-directed jokes may read as licensed self-mockery.
+
+Power matters too. Humour aimed at those with power is often defended as more legitimate than humour aimed at the weak (\cit{krefting}{Krefting 2014}), but in India the powerful have organised followers. Our second expectation is that jokes that mock an office-holder whose party governs should be more likely to escalate, not less.
+
+\subsection{3.4 Dark Comedy}
+Our proposal studied dark comedy without defining it. Willinger et al.\ (\cit{willinger}{2017}) define black, or dark, humour as humour that treats grave subjects such as death, disease, deformity, disability or war with amusement. We use their definition and add a second condition of our own, so that the label can be applied consistently to a single joke: a joke is dark when its subject is grave (death, violence, rape, disease, disability, or suffering tied to caste or community) and the laugh comes from that gravity rather than from merely mentioning it. A joke that names a tragedy in passing is not dark; one whose punchline depends on finding the tragedy funny is. Dark comedy is therefore a matter of form, not of offence: a joke can be dark without offending anyone in the room, and a political insult can offend deeply without being dark. The distinction matters for our design. If dark comedy simply meant offensive comedy, it would explain escalation by definition. Treated as a genre, it becomes something we can test: are dark jokes more likely to escalate than satire, roasts or crude jokes about the same subjects? And because the laugh in dark comedy depends on the audience agreeing to treat something grave as play, it is the genre where we expect the gap between the room and the online public (Section 3.6) to be widest.
+
+\subsection{3.5 From Offence to Sanction}
+Offence alone does not produce punishment. Labelling theory holds that deviance is created when others successfully apply a label, work done by moral entrepreneurs (\cit{becker}{Becker 1963}). Radcliffe-Brown (\cit{radcliffe}{1934}) distinguished organised sanctions, imposed by a recognised authority through a procedure, from diffuse sanctions, the spontaneous disapproval or violence of the public. In our cases, organised sanctions are police cases, court proceedings, commission summons and administrative actions; diffuse sanctions range from online criticism to threats and assault. Our third expectation is that the form of escalation depends on the means of sanction available to those who take offence: groups with access to a governing party, a statutory body or a protective law should produce organised sanctions, and groups without it only diffuse ones.
+
+Organised sanction can punish without a conviction. Feeley's (\cit{feeley}{1979}) study of a lower criminal court showed that ``the process is the punishment'': arrest, travel, hearings and uncertainty fall on the accused whatever the verdict. Police cases filed in several states are an Indian instance of this.
+
+\subsection{3.6 Two Audiences}
+Research on comedy treats the audience as part of the joke. The stand-up comedian is licensed to say what would be unacceptable elsewhere, on the understanding that it is play (\cit{mintz}{Mintz 1985}). The licence rests on intimacy with a co-present audience that shares references, decides together what is funny and is self-selected by taste. The room is a small public that has chosen the comedian and agreed to play. Goffman's (\cit{goffman1974}{1974}) frame analysis explains why this matters. People make sense of any situation through a frame, a shared definition of ``what is going on here''; the same words mean different things inside different frames. A comic performance is keyed as play, so a line that would be an insult elsewhere is heard as a joke. The frame is held together by cues the room shares: the setup, the comedian's persona, the laughter of others. Online, this dissolves. Audiences collapse into one (\cit{marwick}{Marwick and boyd 2011}): a clip posted by the comedian (collusion) or resurfaced by others (collision) reaches people who never agreed to play (\cit{davis}{Davis and Jurgenson 2014}). Online, strangers who were never part of the performance can judge it, and people who never saw it can label the comedian. Our fourth expectation is that jokes accepted in the room will be judged differently online, especially when resurfaced without the frame that made them acceptable.
+
+\subsection{3.7 Stigma}
+Controversies can also change how a comedian is seen. Goffman (\cit{goffman1963}{1963, 3}) defined stigma as an attribute that reduces a person ``from a whole and usual person to a tainted, discounted one,'' and called its spread to associates courtesy stigma. Link and Phelan (\cit{link}{2001}) specify that stigma exists when five components occur together: labelling, stereotyping, separation, status loss and discrimination, and only in a situation of power that allows them to unfold. We use their components to ask when criticism of a joke becomes exclusion of a person, and whether it follows the comedian's identity. In our coding, labelling, stereotyping, separation, status loss and the power of the labellers are recorded directly; discrimination is recorded through the sanctions themselves (Section 5.5).
+
+%==================== 4. RESEARCH QUESTIONS ====================
+\section{4.\ RESEARCH QUESTIONS AND OBJECTIVES}
+\textbf{Main research question.} What topics are involved when Indian stand-up comedians come under public scrutiny, and, once a joke becomes a controversy, why does it end so differently: in online criticism only, in legal action, in extra-legal action such as threats and violence, or in both?
+
+Three sub-questions guide the analysis:
+\begin{description}[leftmargin=4.5em,style=nextline,itemsep=0.2em]
+\item[SQ1.] \emph{The joke.} Do the topic of a joke, its direction (punching up or down) and its genre go with different outcomes?
+\item[SQ2.] \emph{Context.} How do the performance setting and the way a clip travels shape escalation, and how does the audience in the room differ from the audience online?
+\item[SQ3.] \emph{Reaction.} Who mobilises, through which channel, how is the comedian stigmatised, and does the comedian's own identity matter?
+\end{description}
+
+\textbf{Objectives.} The study aims:
+\begin{enumerate}[itemsep=0.1em]
+\item to document how 24 controversies involving Indian comedians unfolded and ended, from the joke to its last legal or extra-legal consequence;
+\item to identify which features of a joke, judged before anyone reacted, are associated with escalation;
+\item to explain the route escalation took by tracing who acted and through which institutions;
+\item to compare how the same jokes were received by the audience in the room and by the public online; and
+\item to assess what the controversies did to the comedians and to those around them.
+\end{enumerate}
+
+\textbf{Expectations.} From the theories reviewed above, we expect that escalation is more likely when a joke (E1) profanes the sacred of a group other than the comedian's own, or (E2) mocks an office-holder whose party governs; that (E3) the form of escalation depends on the means of sanction available to those who take offence; and that (E4) jokes accepted in the room are judged differently once they travel online.
+
+%==================== 5. METHODOLOGY ====================
+\section{5.\ RESEARCH METHODOLOGY}
+\subsection{5.1 Changes from the Proposal}
+Our mid-semester proposal (Appendix B) planned to study how online outrage against Indian dark comedy escalates, through a large corpus of YouTube comments analysed computationally, and a survey of ordinary viewers. We changed this design for three reasons. First, comments cannot answer the question that mattered most: why one comedian is jailed and another is not. That difference lies in police complaints, court orders, commission summons and street action, which are recorded in news and legal sources, not in comment threads. Second, comments are an uncertain measure of public reaction. Of the 78 videos we found for our cases, 51 were uploads by news channels, so their comments may reflect news audiences more than the comedians' own viewers. Comment sections can also be imbalanced: they may be dominated by a small, vocal group, shaped by how the platform sorts and filters them, missing comments that were deleted or hidden, and mixed with spam or coordinated posting. Detecting such coordination might show that some outrage was organised, but finding none would not show that the rest was genuine or representative. Third, many of the most consequential controversies involved satire and roasts rather than dark comedy, so limiting the study to dark comedy would have left out the cases that best show how escalation works. We therefore widened the study to all genres, made the case rather than the comment the unit of analysis, and dropped the survey. Dark comedy is kept as one genre within the comparison (Section 3.4), and the proposal's concern with online audiences is addressed through the comparison of the room and the internet (Section 6.7). We presented this revised design in our project presentation.
+
+\subsection{5.2 Design}
+We used structured, focused comparison (\cit{george}{George and Bennett 2005}): every case answers the same questions (structured), limited to what bears on our research question (focused). This lets us trace how each controversy unfolded while comparing across cases.
+
+\subsection{5.3 Case Selection}
+We selected 24 controversies that met four criteria: a joke by an Indian comedian, or a clearly marked comparison case such as a TV show, sketch or college skit; at least two independent news sources, with a reprinted wire story counted once; a controversy between 2018 and 2026; and enough material to establish the joke, a dated timeline and the outcome.
+
+Within these criteria, we chose cases purposively for variation in outcome, topic, language (Hindi, Marathi, Telugu, Tamil), year and form. No complete list of controversies exists to sample from, and a question about why outcomes differ needs cases that differ, so we deliberately included controversies that stayed online, not only those that escalated.
+
+We also built in matched pairs that hold one factor roughly constant, following Mill's method of difference as used in case-study research (\cit{george}{George and Bennett 2005}): the same comedian with different endings (Kamra 2018 and 2025; More 2025 and 2026; Fernandes 2024 and 2025; Faruqui 2021 and 2024); jokes about the same rulers in the same weeks in different states (Katikala and Sarat); the same show (\emph{India's Got Latent} and Raina's 2026 roast); and similar dark jokes in the same week (Virli and Mohanraj).
+
+\subsection{5.4 The Case Template and the Evidence}
+Each case was written up in a case file with the same sections (Table 1). Every timeline event was dated and marked confirmed (two independent sources or an official record), reported (one source) or disputed. Alongside news and legal records, we used YouTube captions of 67 videos to read the full performance, not only the viral clip. Each team member owned six cases, watched their clips, recorded the room's reaction and compared the full performance with what circulated. Every case file lists its numbered sources with outlet, date and link (section J); the files are linked from Appendix A, and every case fact in this report is taken from them.
+
+\begin{longtable}{@{}p{1.4in}p{4.6in}@{}}
+\caption*{\textbf{Table 1.} The Case Template}\\
+\toprule
+Section & What it records\\
+\midrule
+\endfirsthead
+\toprule
+Section & What it records\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+A. Basic facts & Comedian; dates of performance and controversy; venue, city and state; platform where it first circulated; language; audience size at the time; other fame; whether it is a comparison case\\
+B. The joke & What was said, from the transcript or a quotation, and who checked it; subject; moral foundations violated; taboo domain; humour type; dark and satire type, each with a reason; target and direction; form and main technique\\
+C. Context (four layers) & Performance: the original audience and how clearly the joke was framed as comedy. Circulation: collusion or collision, who first spread it, months between performance and controversy, caption of the most-viewed version. Reception: who reacted and how close they were to the target. Society: elections, related events, other controversies in the preceding month\\
+D. Timeline & Every dated event (performance, upload, resurfacing, statement, complaint, police case, arrest, summons, court order, threat, vandalism, disruption, cancellation, apology) with the actor, confidence and sources; days to peak attention and to fading\\
+E. Reaction & Who objected and their exact words; the moral foundation they invoked; the function of the humour for the room and as framed by objectors; who defended the comedian; how the news framed it\\
+F. Outcome & Organised sanctions (complainant, legal basis, police, court, commission or administrative action); diffuse sanctions (online, or threats, disruption, vandalism, assault, forced apology); the stigma components; courtesy stigma; how it ended; winners and losers\\
+G. Comedian's response & Apology, refusal, clarification, deletion or silence; when; whether it changed the course of events; the comedian's own account\\
+H. Interpretation & A verdict (supported, partly, not supported, not relevant) with evidence for each theoretical lens: scandal, moral panic, strategic offence, mobilisation, law as a weapon, online publics, platform amplification, context collapse, stigma and labelling, the sacred, humour theory, identity and power, fandom, apology; the best explanation; rival explanations ruled out\\
+I. Comparison notes & Matched pairs and what the case adds\\
+J. Sources and confidence & Numbered sources with outlet, date and link (a wire story counted once); search terms and dates; unresolved disputes\\
+K. The joke in the clip & Timestamps and key lines with translation; setup and follow-up; room reaction; what the viral clip cut from the full performance; how accurately the news described it; what the recording cannot show\\
+L. Owner's check & The team member who watched the clips confirms or corrects the coding\\
+Coding summary & One standard value per variable, collected into the comparison table\\
+\end{longtable}
+
+\subsection{5.5 Coding}
+Every case was coded with labels from published schemes (Table 2). What the joke did was coded from the joke as performed, and what happened from the reaction. The moral foundations a joke violated were coded from its content and target, not from objectors' claims, which we recorded separately.
+
+\begin{longtable}{@{}p{1.25in}p{3.05in}p{1.55in}@{}}
+\caption*{\textbf{Table 2.} Labels, Values and Sources}\\
+\toprule
+Label & Values & Source\\
+\midrule
+\endfirsthead
+\toprule
+Label & Values & Source\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Moral foundation violated & care, fairness, loyalty, authority, sanctity, none & \cit{graham}{Graham, Haidt, and Nosek (2009)}\\
+Taboo domain & body; sex; disease and death; sacred naming (sacred persons, objects and places); food; none & \cit{allan}{Allan and Burridge (2006)}\\
+Humour type & irony, satire, sarcasm, overstatement or understatement, self-deprecation, teasing, reply to a rhetorical question, clever reply, double entendre, transformed frozen expression, pun & \cit{long}{Long and Graesser (1988)}\\
+Dark & yes if the subject is grave and the laugh comes from that gravity & Adapted from \cit{willinger}{Willinger et al.\ (2017)}\\
+Satire type & for satirical jokes only: juvenalian (contemptuous) or horatian (gentle) & \cit{holbert}{Holbert et al.\ (2011)}\\
+Direction & up, down, lateral, self, contested & Adapted from \cit{krefting}{Krefting (2014)}\\
+Circulation & collusion (posted by the comedian), collision (resurfaced by others), live only & \cit{davis}{Davis and Jurgenson (2014)}\\
+Stigma components & labelling, stereotyping, separation, status loss, and power of the labellers; each yes or no (discrimination is recorded through the sanctions below) & \cit{link}{Link and Phelan (2001)}\\
+Courtesy stigma & yes or no: venue, organiser, platform or audience punished & \cit{goffman1963}{Goffman (1963)}\\
+Organised sanction & yes if police, a court, a commission or an administrative body acted & \cit{radcliffe}{Radcliffe-Brown (1934)}\\
+Diffuse sanction & online (disapproval only) or force (threats, disruption, vandalism, assault, forced apology) & \cit{radcliffe}{Radcliffe-Brown (1934)}\\
+Outcome & online only, legal, extra-legal, both: derived from the two sanctions & \cit{radcliffe}{Radcliffe-Brown (1934)}\\
+\end{longtable}
+
+The outcome follows from the two sanctions: online only (no organised sanction, diffuse sanction online), legal (organised sanction), extra-legal (diffuse sanction by force) or both. ``Legal'' therefore includes administrative action by a state body, such as a cancelled booking at a state university. A complaint or private notice that no authority acted on does not count as an organised sanction.
+
+\subsection{5.6 Analytic Strategy}
+We explain outcomes only with features of the joke that existed before anyone reacted: did it violate the sanctity of a group other than the comedian's own, and did it mock an office-holder whose party was in power? An office-holder counts only if the joke's butt is a named leader or party holding office in the state where the joke was performed or at the centre, not the state of the country in general or the hype around a project. On this rule Agrima Joshua's joke, whose butt is online hype about a statue project rather than the Prime Minister, and Vir Das's monologue, which names no leader or party, are coded as not mocking an office-holder. We then check how often jokes with these features escalated (Table 7) and name every case that does not fit.
+
+\subsection{5.7 Verification, Ethics and Reflexivity}
+An AI assistant drafted case files from transcripts and sources under our written instructions, in two independent analyses whose disagreements were settled against the sources. Each case owner watched the clips, recorded their own reading and corrected the coding. Six key facts per case (144) were rechecked against fresh sources, with uncertain ones settled by a team member and two random spot-checks per case. The published labels in Tables 4, 6 and 7 were then applied to the final case files with the AI assistant and checked row by row by one team member. We used only public material and name no ordinary commenters. As students who follow Indian stand-up, we coded what each joke did and what happened, not whether it was acceptable.
+
+%==================== 6. FINDINGS ====================
+\section{6.\ FINDINGS}
+\subsection{6.1 How the Controversies Ended}
+Sixteen of the 24 controversies escalated beyond online criticism (Table 3). The coding of every case is given in Table 4.
+
+\begin{table}[h]
+\tablecaption{Table 3. \normalfont Outcomes of the 24 Controversies}
+\begin{tabular}{@{}p{1.2in}p{4.4in}r@{}}
+\toprule
+Outcome & Cases & $n$\\
+\midrule
+Online only & Fernandes 2025, Kapil 2024, Mohanraj 2026, Parithabangal 2025, Raina 2026, Rangeela 2021, Sachdeva 2025, Shah 2021 & 8\\
+Legal & Bharti 2022, Jain University 2023, Kamra 2018, More 2026, Raina SMA 2025, Virli 2026 & 6\\
+Extra-legal & Faruqui 2024, Fernandes 2024, More 2025, Sarat 2026 & 4\\
+Both & Agrima 2020, Kamra 2025, Katikala 2026, Latent 2025, Munawar 2021, Vir Das 2021 & 6\\
+\bottomrule
+\multicolumn{3}{@{}p{6.1in}@{}}{\footnotesize\emph{Note:} Cases are named by comedian (or show) and the year of the controversy; Appendix A describes each joke and links to its case file. Latent 2025 is the \emph{India's Got Latent} episode; Raina SMA 2025 is Samay Raina's joke about a baby with spinal muscular atrophy (SMA); Munawar 2021 and Faruqui 2024 are two separate controversies involving Munawar Faruqui.}\\
+\end{tabular}
+\end{table}
+
+\begin{landscape}
+\small
+\begin{longtable}{@{}p{1.1in}p{1.25in}p{1.15in}p{1.8in}ccccc@{}}
+\caption*{\normalsize\textbf{Table 4.} Coding of All 24 Cases}\\
+\toprule
+Case & MFT (joke) & Taboo domain & Humour type & Dark & Satire & Stigma & Org. & Diffuse\\
+\midrule
+\endfirsthead
+\toprule
+Case & MFT (joke) & Taboo domain & Humour type & Dark & Satire & Stigma & Org. & Diffuse\\
+\midrule
+\endhead
+\midrule
+\multicolumn{9}{@{}p{8.6in}@{}}{\footnotesize\emph{Note:} MFT = moral foundation violated by the joke. Stigma = all five coded Link and Phelan elements present (labelling, stereotyping, separation, status loss, power). Org.\ = organised sanction.}\\
+\bottomrule
+\endfoot
+Agrima 2020 & authority & sacred naming & satire, sarcasm, overstatement & no & horatian & yes & yes & force\\
+Bharti 2022 & sanctity & body & overstatement, teasing & no & none & no & yes & online\\
+Faruqui 2024 & loyalty & sex & teasing, overstatement & no & none & no & no & force\\
+Fernandes 2024 & sanctity, loyalty & food, disease and death & irony, satire, sarcasm & no & horatian & yes & no & force\\
+Fernandes 2025 & authority, care & disease and death & satire, sarcasm, irony, overstatement & yes & juvenalian & no & no & online\\
+Jain University 2023 & fairness, care, sanctity & sacred naming & pun & yes & none & yes & yes & online\\
+Kamra 2018 & authority & none & satire, sarcasm, irony & no & juvenalian & yes & yes & online\\
+Kamra 2025 & authority & none & satire, sarcasm, transformed frozen expression & no & juvenalian & yes & yes & force\\
+Kapil 2024 & care & body & teasing, irony & no & none & no & no & online\\
+Katikala 2026 & authority & none & satire, teasing, irony & no & horatian & yes & yes & force\\
+Latent 2025 & sanctity, authority & sex & teasing, overstatement & no & none & yes & yes & force\\
+Mohanraj 2026 & care, authority & disease and death, body & irony, overstatement & yes & horatian & no & no & online\\
+More 2025 & none & none & teasing, overstatement & no & none & no & no & force\\
+More 2026 & care, sanctity & sex & teasing, irony & no & none & yes & yes & online\\
+Munawar 2021 & sanctity, care, authority & sacred naming, disease and death & irony, satire & yes & juvenalian & yes & yes & force\\
+Parithabangal 2025 & loyalty, authority & disease and death & satire, irony, pun & yes & juvenalian & no & no & online\\
+Raina 2026 & loyalty, care & disease and death & teasing, pun, double entendre, sarcasm & yes & none & no & no & online\\
+Raina SMA 2025 & care & disease and death & irony, sarcasm, overstatement, teasing & yes & none & yes & yes & online\\
+Rangeela 2021 & authority & none & satire, irony, overstatement & no & horatian & no & no & online\\
+Sachdeva 2025 & sanctity, authority & sex & self-deprecation, teasing, clever reply, irony & no & none & no & no & online\\
+Sarat 2026 & authority & disease and death & satire, irony, teasing & no & horatian & no & no & force\\
+Shah 2021 & care, fairness & disease and death & irony, sarcasm & yes & none & no & no & online\\
+Vir Das 2021 & loyalty, authority & sex, disease and death & irony, satire & no & juvenalian & yes & yes & force\\
+Virli 2026 & care, sanctity & sex, disease and death & irony & yes & none & no & yes & online\\
+\end{longtable}
+\end{landscape}
+
+\subsection{6.2 Which Topics Were Involved}
+Coded by taboo domain (\cit{allan}{Allan and Burridge 2006}), the most common topics were disease, death and killing (11 jokes, from a baby's fatal illness to rape, honour killing and the April 2025 terror attack in Pahalgam, Kashmir) and sex (6), followed by the body (3), sacred persons and places (3) and food (1). Five jokes, four of them political, touched no taboo domain (Table 5). By subject, politics was the largest group (10 jokes), followed by family and sexuality, gender violence, religion, caste, region, disability and celebrity. Scrutiny was thus not confined to the classic taboos.
+
+\begin{table}[h]
+\tablecaption{Table 5. \normalfont Taboo Domain of the Joke and Outcome}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Taboo domain & Online only & Legal & Extra-legal & Both & Jokes\\
+\midrule
+Disease, death and killing & 5 & 2 & 2 & 2 & 11\\
+Sex & 1 & 2 & 1 & 2 & 6\\
+Body & 2 & 1 & 0 & 0 & 3\\
+Sacred persons and places & 0 & 1 & 0 & 2 & 3\\
+Food & 0 & 0 & 1 & 0 & 1\\
+None & 1 & 1 & 1 & 2 & 5\\
+\bottomrule
+\multicolumn{6}{@{}l}{\footnotesize\emph{Note:} A joke can touch more than one domain.}\\
+\end{tabular}
+\end{table}
+
+\subsection{6.3 Same Topics, Different Fates}
+The topic did not decide the outcome. No taboo domain is tied to one ending: jokes about disease and death stayed online in five cases and escalated in six. Three pairs show this. Jokes about sex and parents brought \emph{India's Got Latent} police cases in several states, NCW summons and a Supreme Court hearing, while Swati Sachdeva's routine about her mother finding her vibrator drew only online criticism. Dark jokes about violence against women and children brought NCW and police summons for Madhur Virli, but nothing for Aishwarya Mohanraj in the same weeks. Jokes about caste led to arrests over the Jain University skit, which punned on ``Beer Ambedkar'' and mocked Dalits, but only to online criticism for Neville Shah's jokes about reservation.
+
+Politics came closest to a rule, with eight of ten political jokes escalating. Even here the subject was not enough: Shyam Rangeela's imitation of the Prime Minister and Daniel Fernandes's 2025 jokes about ministers drew only a complaint and a private notice that no authority acted on.
+
+Objectors also helped decide what a joke was about. Bharti Singh's joke about beards names no religion, but re-uploads framed it as an insult to the Sikh beard, and two police cases followed. Agrima Joshua mocked the hype around a statue project, not Shivaji, yet it was received as an insult to him. Munawar Faruqui's 2024 line about Konkani people had no religious content but was answered with religious threats. In these cases the topic was supplied in circulation.
+
+Neither direction nor form settled the outcome. Punching up was not safer: seven of ten jokes at the powerful escalated, against four of five at weaker groups, because the powerful have workers, fans or friendly police to act for them. Dark comedy was not riskier: five of nine dark jokes stayed online, and none ended in street action alone. Four of six contemptuous (juvenalian) satires escalated, as did four of six gentle (horatian) ones, and humour types such as irony, teasing and sarcasm appeared across every outcome. How a joke was told mattered less than what it touched and who was offended.
+
+\subsection{6.4 What the Joke Violated}
+The clearest pattern appears when we ask what each joke violated (Table 6). Seven of the eight jokes that degraded something held pure or holy escalated; the exception was Sachdeva's joke about her own family.
+
+\begin{table}[h]
+\tablecaption{Table 6. \normalfont Moral Foundation Violated by the Joke and Escalation}
+\begin{tabular}{@{}lcl@{}}
+\toprule
+Moral foundation & Jokes & Escalated\\
+\midrule
+Sanctity & 8 & 7 (the exception mocked her own family)\\
+Authority & 13 & 8\\
+Loyalty & 5 & 3\\
+Care & 10 & 5\\
+Fairness & 2 & 1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table 7 combines the two conditions that can be judged before any reaction and shows how often each combination escalated.
+
+\begin{table}[h]
+\tablecaption{Table 7. \normalfont Conditions in the Joke and Escalation}
+\begin{tabular}{@{}p{1.1in}p{1.1in}p{2.8in}l@{}}
+\toprule
+Others' sanctity & Ruling office-holder & Cases & Escalated\\
+\midrule
+yes & no & Bharti, Fernandes 2024, Jain University, Latent, More 2026, Virli & 6 of 6\\
+yes & yes & Munawar 2021 & 1 of 1\\
+no & yes & Kamra 2018, Kamra 2025, Katikala, Sarat, Fernandes 2025, Rangeela & 4 of 6\\
+no & no & Agrima, Faruqui 2024, Kapil, Mohanraj, More 2025, Parithabangal, Raina 2026, Raina SMA, Sachdeva, Shah, Vir Das & 5 of 11\\
+\midrule
+\multicolumn{2}{@{}l}{At least one condition} & 13 cases & 11 (85\%)\\
+\multicolumn{2}{@{}l}{Neither condition} & 11 cases & 5 (45\%)\\
+\multicolumn{2}{@{}l}{All cases (base rate)} & 24 cases & 16 (67\%)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Jokes with at least one condition escalated in 11 of 13 cases, those with neither in 5 of 11. The conditions are close to sufficient but not necessary; the cases where they fail are discussed below.
+
+The two are not equally strong. E1 is clearly supported: all seven jokes that profaned another group's sacred escalated. E2 is only weakly supported: jokes mocking a governing office-holder without touching sanctity escalated in four of six cases, about the overall rate (16 of 24). Whether mocking a ruler led anywhere depended on where the joke was told and who could act on it, as the next section shows.
+
+The difference between another group's sacred and one's own is clear in the cases. The \emph{Latent} question asked a contestant about his parents' sex life; Sachdeva's routine mocked her own mother. Both mixed parents and sex, but only the first escalated, and Mohanraj's dark joke about her own mother also stayed online. Self-directed humour seems to carry a licence that the same violation aimed at others does not.
+
+\subsection{6.5 From Violation to Sanction: Who Acts Decides the Route}
+Violation explains whether a controversy escalates, not the form it takes. That depended on who took up the offence and what sanctions they could reach.
+
+A matched pair shows this. In the same weeks of 2026, two Telugu comedians joked about Andhra Pradesh's rulers. Anudeep Katikala, performing in Andhra Pradesh, said the one thing he had learnt from Deputy Chief Minister Pawan Kalyan was ``how to divorce your wife.'' A party office-holder complained, the state police registered a case, and Katikala was picked up in Prayagraj, over a thousand kilometres away, before a magistrate released him. Sarat joked about the Chief Minister and his son in Bengaluru, outside the party's state. Supporters stormed his stage and forced an apology, but no police case followed, and the party disowned them. The jokes were similar; what differed was whether the offended party controlled the police where the comedian stood.
+
+Three routes appear across the cases. Where the target's party governed locally, organised and diffuse sanctions came together: Kamra's 2025 venue was vandalised and a police case filed the same day, and the venue was partly demolished the next. Where a statutory body acted, the route was legal: the NCW summoned More over a crowd-work segment about a woman, and Virli after his rape joke resurfaced, and police action followed. Where those offended had no access to the state, they used threats and force: an opposition legislator in Telangana threatened Fernandes and his Hyderabad show was cancelled, and self-described fans assaulted More in Solapur in 2025. Where nobody with standing acted, the controversy faded: politicians criticised Raina's 2026 roast, but nobody filed anything.
+
+Table 8 brings these routes together for the 16 controversies that escalated, recording who took up each joke and whether they could reach an organised sanction. We judged access from who the actor was, not from what followed: a party governing the state where the actor operated, a state institution, a statutory body with a mandate over the target group, a law that specifically protects the group or object joked about, or a court. Of the 13 taken up by actors with such access, 12 produced an organised sanction; all three taken up by actors without it ended in diffuse sanction alone. The one exception was Faruqui's 2024 case, in which a governing-party legislator chose threats over a complaint, and the episode ended within a day when Faruqui apologised. Access made organised sanction possible, not automatic, as Raina's 2026 roast also shows. Two of these codings are generous: anyone may petition the Supreme Court or file a complaint under Section 295A, so for Raina SMA and Bharti ``access'' is close to true by definition. The pattern is therefore consistent with E3 rather than a strict test of it.
+
+\begin{longtable}{@{}p{1.15in}p{2.25in}p{1.5in}p{0.85in}@{}}
+\caption*{\textbf{Table 8.} Access to Sanction and the Form of Escalation}\\
+\toprule
+Case & Who took it up & Access to organised sanction & Outcome\\
+\midrule
+\endfirsthead
+\toprule
+Case & Who took it up & Access to organised sanction & Outcome\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Agrima 2020 & Legislator of a party governing Maharashtra; activists of another party & Yes: governing party & Both\\
+Kamra 2025 & Legislator and workers of Shinde's party, governing Maharashtra & Yes: governing party & Both\\
+Katikala 2026 & Office-holder of a party governing Andhra Pradesh & Yes: governing party & Both\\
+Munawar 2021 & Activist group led by the son of a legislator of the party governing Madhya Pradesh & Yes: governing party & Both\\
+Vir Das 2021 & Ruling-party office-holders; a state minister & Yes: governing party & Both\\
+Latent 2025 & Police in several states; the NCW & Yes: state and statutory body & Both\\
+Kamra 2018 & Former students, through a state university & Yes: state institution & Legal\\
+More 2026 & The NCW & Yes: statutory body & Legal\\
+Virli 2026 & The NCW & Yes: statutory body & Legal\\
+Bharti 2022 & The Sikh gurdwara committee; a Dalit organisation & Yes: religious-offence law (295A) & Legal\\
+Jain University 2023 & State Social Welfare Department official & Yes: protective statute (SC/ST Act) & Legal\\
+Raina SMA 2025 & Disability advocacy group & Yes: the Supreme Court & Legal\\
+Faruqui 2024 & Legislator of a party governing Maharashtra & Yes: governing party & Extra-legal\\
+Fernandes 2024 & Legislator of an opposition party in Telangana & No & Extra-legal\\
+More 2025 & Self-described fans of an actor & No & Extra-legal\\
+Sarat 2026 & Supporters of a party governing another state & No & Extra-legal\\
+\end{longtable}
+
+This fits Radcliffe-Brown's (\cit{radcliffe}{1934}) distinction: the same injury produced organised sanction when the injured could appeal to a recognised authority, and diffuse sanction when they could not. Becker's (\cit{becker}{1963}) moral entrepreneurs appear throughout, from legislators with a record of threatening comedians to the religious body that filed cases over Bharti Singh's clip and the advocacy group that took Raina's joke about a baby with spinal muscular atrophy to the Supreme Court.
+
+\subsection{6.6 The Legal Tools Used}
+The legal tools matched what the jokes violated (Table 9). The religious-feelings law, Section 295A, was used in only three cases, all coded as violating sanctity: Munawar Faruqui in 2021, Bharti Singh and the Jain University skit. A Hindu activist group used it against a Muslim comedian, but so did the body that manages Sikh gurdwaras, so minorities used it too, even if the heaviest process fell on a Muslim comedian. Jokes about sex and women went through the obscenity provision (Section 67) of the Information Technology Act, 2000 (IT Act) and the NCW (Latent, More 2026, Virli, Katikala). Jokes about rulers went through defamation and public-mischief provisions of the BNS (Kamra 2025, Katikala) or administrative action: a cancelled university booking (Kamra 2018), a municipal demolition (Kamra 2025) and a minister's declared ban (Vir Das). The skit mocking Dalits brought the Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act (SC/ST Act), and the joke about a disabled child went straight to the Supreme Court.
+
+One joke could also multiply the process across states: Latent produced cases in Assam, Maharashtra and Rajasthan, Munawar Faruqui faced cases in Madhya Pradesh and Uttar Pradesh, and More in Maharashtra and Haryana, while Katikala, booked in Andhra Pradesh, was detained in Uttar Pradesh. There was no single ``hurt sentiments'' route: each kind of violation had its own legal tool, used by different complainants.
+
+\begin{longtable}{@{}p{1.15in}p{2.75in}p{2.0in}@{}}
+\caption*{\textbf{Table 9.} Organised Sanctions and the Legal Tools Used}\\
+\toprule
+Case & Legal or administrative tool & Invoked by\\
+\midrule
+\endfirsthead
+\toprule
+Case & Legal or administrative tool & Invoked by\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Munawar 2021 & IPC 295A and 298 (Indore); IPC 153A, 295A and IT Act (Prayagraj); 37 days in custody & Hindu activist group led by the son of a Bharatiya Janata Party (BJP) legislator\\
+Bharti 2022 & Two FIRs under IPC 295A in Punjab; National Commission for Minorities sought reports & Shiromani Gurdwara Parbandhak Committee; Guru Ravidas Tiger Force\\
+Jain University 2023 & SC/ST (Prevention of Atrocities) Act; IPC 153A and 295A; arrests & Official of the state Social Welfare Department\\
+Latent 2025 & FIRs in Assam, Maharashtra (IT Act) and Rajasthan; NCW summons; episode blocked; Supreme Court proceedings & Police, complainants, NCW\\
+More 2026 & IT Act 67 and BNS provisions (Maharashtra, Haryana); NCW summons & NCW (on its own motion); police\\
+Virli 2026 & NCW notice and hearing; cyber-police summons & NCW; a complainant\\
+Katikala 2026 & BNS 356(2) (defamation), 353(2) and 79; IT Act 67; detention & Office-holder of a governing coalition party\\
+Kamra 2025 & Four FIRs under BNS 353 and 356(2); legislative privilege proceedings; municipal demolition & Legislator and functionaries of Shinde's party\\
+Kamra 2018 & Cancelled university booking (administrative) & State university, after a letter from former students\\
+Agrima 2020 & State Home Minister directed police to act; no FIR found & Legislator of a governing party\\
+Vir Das 2021 & Police complaints; a state minister's declared ban & Ruling-party office-holders; a Hindu nationalist organisation\\
+Raina SMA 2025 & Supreme Court petition; ordered apology, fundraising and costs & Cure SMA Foundation of India\\
+\end{longtable}
+
+\subsection{6.7 Two Audiences: The Room and the Internet}
+Wherever the recordings let us hear the room, the audience laughed or applauded: at the Jain University skit, Mohanraj, More's 2026 crowd work, Virli, Sarat, Katikala and Raina's 2026 roast, and Vir Das received a standing ovation for the monologue that later drew police complaints. No room objected; the objectors had not been there.
+
+The two audiences differ in kind. The room is small, self-selected and paying, shares the comedian's references and has accepted the frame of play. The online audience is large and unselected and includes the people being joked about, for whom the violation is close. The room hears a joke in sequence, after its setup; online, most people meet a clip of a few seconds, often captioned by someone who objects to it.
+
+\textbf{Dark comedy in the room and online.} Dark jokes show the gap most sharply, because their laugh depends on agreeing to find something grave funny. Every dark joke whose room is audible drew laughter or applause, including Virli's joke about rape and murder and Mohanraj's about cutting a newborn, and the Jain University skit was applauded at venue after venue. Online, four of the nine escalated. Virli's clip drew laughs and circulated for a year with little reaction, then brought NCW and police summons once it resurfaced during a wave of attention to comedians. Dark jokes depended more than other genres on the room's acceptance, and that acceptance did not carry over online.
+
+\textbf{Waves of attention.} Clips resurfaced by others escalated in six of eight cases, against nine of fifteen posted by the comedians, and resurfacing came in waves: Raina's 2022 joke about a sick baby during the Latent controversy, and Virli's and Mohanraj's clips during the controversy over More. Yet the wave did not make escalation more likely (nine of twelve controversies escalated before Latent, seven of twelve after); it changed which clips were noticed, not how far each went.
+
+Viral clips usually stripped the frame: the Latent clip cut the panel's immediate mockery of the question, and the line Sarat's hecklers objected to actually praised the Chief Minister. Yet restoring the frame would not have changed most outcomes. Context collapse explains why anger started, not how far it went.
+
+\textbf{Stigmatising online.} The online space also made stigmatising easy. Labels that later justified sanctions, such as ``anti-national,'' ``green snake'' and ``sick,'' circulated among people who had not seen the performance and attached to the comedian rather than the joke. Unlike the joke, a label needs no setup to be understood, so it spread further than the clip. This is labelling, the first component of stigma in Link and Phelan's (\cit{link}{2001}) sense. Whether it led to exclusion depended on actors with power offline (Table 8).
+
+\subsection{6.8 Identity, Stigma and the Process as Punishment}
+In eleven cases the reaction met our coding of Link and Phelan's (\cit{link}{2001}) definition of stigma: the comedian was labelled, stereotyped, set apart and made to lose status by people with power, and the sanctions in Section 6.5 supplied the discrimination. It was clearest when the label attached to the comedian's identity. Munawar Faruqui was jailed in 2021 over jokes that were never recorded; in 2024 a governing-party legislator answered his line about Konkani people by calling him a ``green snake'' to be sent to Pakistan, a religious label for a joke with no religious content. Kamra's 2018 university show was cancelled after former students called him ``anti-national,'' with no joke cited. Women comedians faced gendered abuse, such as the rape threats against Agrima Joshua. Of the four women in our cases, two saw their controversies escalate, so gender shaped the form of abuse more than the likelihood of sanction. We did not code every comedian's religion or caste, so these observations rest on named cases.
+
+Stigma also spread. In eleven cases venues, organisers or audiences were punished: The Habitat in Mumbai was vandalised after Agrima Joshua's joke and partly demolished after Kamra's; a venue owner was named in a police case and an audience member lost his job after More's 2026 show; a petrol-pump owner was pressured after appearing in Rangeela's video. This is Goffman's (\cit{goffman1963}{1963}) courtesy stigma.
+
+No case ended in a conviction. Courts granted bail, barred arrests or quashed cases, but only after custody, travel between states, summons and cancelled shows had done their work: the process was the punishment (\cit{feeley}{Feeley 1979}). Apologies worked only against diffuse sanction. Forced apologies ended street pressure within a day for Faruqui in 2024 and on stage for Sarat, but none stopped a police case once it had begun.
+
+\subsection{6.9 Where the Account Fails}
+Seven cases do not fit the two conditions. Two mocked governing leaders but drew no organised sanction: Rangeela's imitation of the Prime Minister and Fernandes's 2025 set, which drew only a complaint and a private notice. Mocking a ruler is not enough if no one with standing acts. Five escalated without either condition, each by another route: Raina's joke about a baby with spinal muscular atrophy went to the Supreme Court under disability law; More's 2025 roast of an actor was punished by the actor's fans; Agrima Joshua's statue joke was read as an insult to a regional icon; Vir Das's ``Two Indias'' monologue as an insult to the nation; and Faruqui's 2024 line drew a response shaped by his religion and record. Protective law, fandom, claimed icons, the nation and identity are routes our two conditions do not capture.
+
+Two of these failures reflect the measure more than the theory. A regional icon and the nation are sacred in Durkheim's sense (Section 3.3) but fall outside the sanctity foundation, which files them under authority and loyalty. Read with Durkheim's broader sacred, Agrima's and Vir Das's cases extend E1 rather than contradict it, although the nation in Vir Das's monologue is arguably his own group's sacred as much as anyone's, which blurs the line between others' sacred and one's own.
+
+\subsection{6.10 Summary: Answers to the Research Questions}
+Table 10 brings the findings back to the questions and expectations set out in Section 4.
+
+\begin{longtable}{@{}p{1.45in}p{3.45in}p{1.05in}@{}}
+\caption*{\textbf{Table 10.} Answers to the Research Questions and Expectations}\\
+\toprule
+Question or expectation & Answer & Evidence\\
+\midrule
+\endfirsthead
+\toprule
+Question or expectation & Answer & Evidence\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Main question, part 1: which topics are involved? & Death, killing and illness, sex and the family, and above all politics; ten of 24 controversies concerned politics & Sections 6.2--6.3; Table 5\\
+Main question, part 2: why do endings differ? & What the joke violated decides whether it escalates; access to sanction decides the form & Sections 6.4--6.6; Tables 7, 8\\
+SQ1: topic, direction, genre & None of them decides the outcome; punching up is not safer; dark comedy is not riskier & Section 6.3\\
+SQ2: context and audiences & Rooms laughed where we could hear them, including at every audible dark joke; objectors were not present; online attention moved in waves and the comedian was labelled easily; resurfaced clips escalated in six of eight cases; context collapse explains how anger starts, not how far it goes & Section 6.7\\
+SQ3: who mobilises, stigma, identity & Governing parties, statutory bodies, protective statutes and courts produce organised sanction; others produce threats; stigma in 11 cases, courtesy stigma in 11; identity shaped labels, especially for a Muslim comedian (named cases only; identity was not coded for all) & Sections 6.5, 6.6, 6.8\\
+E1: others' sacred & Supported: 7 of 7 escalated; consistent with two further cases under Durkheim's broader sacred & Table 7; Section 6.9\\
+E2: mocking a ruler & Weakly supported: 4 of 6 escalated without sanctity, about the base rate & Section 6.4\\
+E3: access to sanction & Consistent: 12 of 13 with access produced organised sanction; 3 of 3 without did not; two codings of access are close to definitional & Table 8; Section 6.5\\
+E4: room versus online & Supported where the room is audible; no room objected & Section 6.7\\
+\end{longtable}
+
+%==================== 7. DISCUSSION ====================
+\section{7.\ DISCUSSION}
+The findings support a Durkheimian account, with a qualification. Profaning another group's sacred was the strongest predictor of escalation, as Durkheim (\cit{durkheim}{[1912] 1995}) would expect, and the cases that seemed to escape this rule, a regional icon and the nation, are themselves sacred in his broader sense. But the sacred did not punish by itself: the same violation stayed online when self-directed or when no one with standing took it up, and some ``sacred'' readings were supplied by objectors. In India the sacred is both a shared feeling and a resource that groups invoke, as Nair (\cit{nair}{2023}) argues for ``hurt sentiments'' more broadly.
+
+Access to sanction decided the form of escalation. In Radcliffe-Brown's (\cit{radcliffe}{1934}) terms, groups that could borrow the state's means of punishment, because their party governed locally or a statutory body spoke for them, produced police cases, summons and court proceedings, often alongside street action. Groups that could not were limited to threats, disruption and, once, assault. The Katikala and Sarat pair shows this most clearly: the police moved only where the offended party ran the state. In practice, groups compete for access to the state's power to punish.
+
+Labelling theory (\cit{becker}{Becker 1963}) explains how this access was used: a joke became ``anti-national,'' ``anti-Hindu'' or ``obscene'' when a moral entrepreneur with standing made the label stick, often to the comedian rather than the joke. Stigma followed in eleven cases, and courtesy stigma reached venues and audiences in eleven (\cit{goffman1963}{Goffman 1963}; \cit{link}{Link and Phelan 2001}). With no convictions, the process itself was the punishment (\cit{feeley}{Feeley 1979}), and it may chill other comedians too.
+
+The cases also show two audiences with different rules. The room is a small public that has chosen the comedian and granted the licence of play; the online audience includes the people being joked about and has granted nothing. A violation that feels distant and harmless in the room feels close to the people it targets online, and attention moved in waves, which is why old clips resurfaced together. But the online public mostly decided whether anger started. Whether it became a police case or a street attack was decided offline, by organised actors with access to sanction.
+
+We also considered two other explanations. The first is moral panic (\cit{cohen}{Cohen [1972] 2011}): a burst of disproportionate concern, amplified by the media, that casts comedians as folk devils. Some features fit: the wave after \emph{Latent}, the moral entrepreneurs, and the gap between a joke and a police case in several states. But a panic should raise the general level of reaction, and the wave did not make escalation more likely (Section 6.7); it is better read as a period that brought old clips to light than as a change in how far cases went. The second reading, raised in our proposal, is that outrage is staged, for publicity by comedians or for political advantage by objectors. We cannot see motives, and our design cannot test sincerity. What the cases show is that the actors who turned anger into sanction were mostly organised, and several had done so before, which fits an instrumental use of offence (\cit{nair}{Nair 2023}) without proving that the offence was not felt.
+
+The findings also have the practical implications our proposal promised. For comedians and venues, risk lies less in a topic than in who can act on a joke and where: the same line about a ruler carries different risk in the state that ruler governs. Venues and audiences share the cost through courtesy stigma, which gives them reason to refuse risky material in advance, so any chilling effect may work through bookings more than through courts. For platforms, what travels is the clip, cut and captioned by someone else, rather than the performance; links to the full performance could address the start of outrage, though not its escalation. For the law, the absence of any conviction suggests that the harm lies in how easily a complaint becomes a process, not in what courts finally decide.
+
+Finally, the results show equifinality, that is, the same outcome reached by different routes (\cit{george}{George and Bennett 2005}): escalation came mostly through others' sanctity or mockery of rulers, but also through disability law, fandom, claimed icons, the nation and the comedian's identity.
+
+%==================== 8. LIMITATIONS ====================
+\section{8.\ LIMITATIONS AND FUTURE RESEARCH}
+Several limitations apply. First and most important, all 24 cases are controversies, so we can compare how they end but not how often jokes on a topic become controversies; many jokes that mock rulers or profane the sacred surely pass unnoticed. The next step is to add jokes with the same conditions that drew no reaction, chosen where a reaction was possible, such as harsher lines from the same specials. Second, the numbers are small, so ``seven of seven'' is a pattern attached to named cases, not a statistical estimate. Third, coding was done within one team, without a formal measure of agreement between independent coders; the published-label coding in Tables 4, 6 and 7 was applied with an AI assistant and checked by one team member. Fourth, access to sanction is observed only for those who acted, so it explains the form of escalation better than its occurrence. Fifth, having moved away from comment analysis (Section 5.1), we cannot measure how attention spread or test how representative online outrage is, the question our proposal set out to answer; our claims about waves rest on timelines. A comment study of the same 24 cases, using the comedians' own uploads rather than news reuploads, would be a natural extension. Sixth, some performances were never recorded and captions rarely mark laughter, so evidence on room reactions is partial. Seventh, the sanctity foundation is narrower than Durkheim's sacred, so a coding scheme built directly on Durkheim's categories might sort a few cases differently. Finally, there are no Bengali or Kannada cases, and recent cases are easier to find than older ones.
+
+%==================== 9. CONCLUSION ====================
+\section{9.\ CONCLUSION}
+Why do some jokes in India end in police cases and broken venues while others fade within a week? Our comparison of 24 controversies suggests the answer lies less in what a joke is about than in what it violates and who can act on that. Jokes that profaned another group's sacred usually escalated, and whether escalation meant a police case, a street attack or both depended on whether those offended could borrow the state's means of punishment. The room granted comedians a licence that the online public did not, so jokes that drew laughter on stage could draw police cases once they travelled. And with no convictions, the punishment lay in the process. Comedy controversies in India are contests over access to sanction, and they show how unevenly offended groups can draw on the state to punish speech. By comparing many controversies rather than one, and by separating what a joke violates from who can punish it, the study offers a way to explain both whether a joke escalates and the form its punishment takes.
+
+%==================== 10. REFERENCES ====================
+\clearpage
+\section{10.\ REFERENCES}
+\begin{singlespace}
+\refentry{allan}{Allan, Keith, and Kate Burridge. 2006. \emph{Forbidden Words: Taboo and the Censoring of Language}. Cambridge: Cambridge University Press. \url{https://doi.org/10.1017/CBO9780511617881}.}
+
+\refentry{becker}{Becker, Howard S. 1963. \emph{Outsiders: Studies in the Sociology of Deviance}. New York: Free Press. \url{https://archive.org/details/outsidersstudies00beck}.}
+
+\refentry{cohen}{Cohen, Stanley. [1972] 2011. \emph{Folk Devils and Moral Panics: The Creation of the Mods and Rockers}. Routledge Classics. London: Routledge. \url{https://doi.org/10.4324/9780203828250}.}
+
+\refentry{davis}{Davis, Jenny L., and Nathan Jurgenson. 2014. ``Context Collapse: Theorizing Context Collusions and Collisions.'' \emph{Information, Communication \& Society} 17(4):476--85. \url{https://doi.org/10.1080/1369118X.2014.888458}.}
+
+\refentry{durkheim}{Durkheim, \'Emile. [1912] 1995. \emph{The Elementary Forms of Religious Life}. Translated by Karen E. Fields. New York: Free Press. \url{https://archive.org/details/elementaryformso0000durk_k9c2}.}
+
+\refentry{feeley}{Feeley, Malcolm M. 1979. \emph{The Process Is the Punishment: Handling Cases in a Lower Criminal Court}. New York: Russell Sage Foundation. \url{https://archive.org/details/processispunish00feel}.}
+
+\refentry{george}{George, Alexander L., and Andrew Bennett. 2005. \emph{Case Studies and Theory Development in the Social Sciences}. Cambridge, MA: MIT Press. \url{https://archive.org/details/casestudiestheor0000geor}.}
+
+\refentry{goffman1963}{Goffman, Erving. 1963. \emph{Stigma: Notes on the Management of Spoiled Identity}. Englewood Cliffs, NJ: Prentice-Hall. \url{https://archive.org/details/stigmanotesonman0000goff}.}
+
+\refentry{goffman1974}{Goffman, Erving. 1974. \emph{Frame Analysis: An Essay on the Organization of Experience}. New York: Harper \& Row. \url{https://archive.org/details/frameanalysisess0000goff_u8p5}.}
+
+\refentry{graham}{Graham, Jesse, Jonathan Haidt, and Brian A. Nosek. 2009. ``Liberals and Conservatives Rely on Different Sets of Moral Foundations.'' \emph{Journal of Personality and Social Psychology} 96(5):1029--46. \url{https://doi.org/10.1037/a0015141}.}
+
+\refentry{holbert}{Holbert, R. Lance, Jay Hmielowski, Parul Jain, Julie Lather, and Alyssa Morey. 2011. ``Adding Nuance to the Study of Political Humor Effects: Experimental Research on Juvenalian Satire versus Horatian Satire.'' \emph{American Behavioral Scientist} 55(3):187--211. \url{https://doi.org/10.1177/0002764210392156}.}
+
+\refentry{krefting}{Krefting, Rebecca. 2014. \emph{All Joking Aside: American Humor and Its Discontents}. Baltimore: Johns Hopkins University Press. \url{https://archive.org/details/alljokingasideam0000kref}.}
+
+\refentry{kuipers}{Kuipers, Giselinde. 2011. ``The Politics of Humour in the Public Sphere: Cartoons, Power and Modernity in the First Transnational Humour Scandal.'' \emph{European Journal of Cultural Studies} 14(1):63--80. \url{https://doi.org/10.1177/1367549410370072}.}
+
+\refentry{link}{Link, Bruce G., and Jo C. Phelan. 2001. ``Conceptualizing Stigma.'' \emph{Annual Review of Sociology} 27:363--85. \url{https://doi.org/10.1146/annurev.soc.27.1.363}.}
+
+\refentry{long}{Long, Debra L., and Arthur C. Graesser. 1988. ``Wit and Humor in Discourse Processing.'' \emph{Discourse Processes} 11(1):35--60. \url{https://doi.org/10.1080/01638538809544690}.}
+
+\refentry{marwick}{Marwick, Alice E., and danah boyd. 2011. ``I Tweet Honestly, I Tweet Passionately: Twitter Users, Context Collapse, and the Imagined Audience.'' \emph{New Media \& Society} 13(1):114--33. \url{https://doi.org/10.1177/1461444810365313}.}
+
+\refentry{mcgraw2010}{McGraw, A. Peter, and Caleb Warren. 2010. ``Benign Violations: Making Immoral Behavior Funny.'' \emph{Psychological Science} 21(8):1141--49. \url{https://doi.org/10.1177/0956797610376073}.}
+
+\refentry{mcgraw2012}{McGraw, A. Peter, Caleb Warren, Lawrence E. Williams, and Bridget Leonard. 2012. ``Too Close for Comfort, or Too Far to Care? Finding Humor in Distant Tragedies and Close Mishaps.'' \emph{Psychological Science} 23(10):1215--23. \url{https://doi.org/10.1177/0956797612443831}.}
+
+\refentry{mintz}{Mintz, Lawrence E. 1985. ``Standup Comedy as Social and Cultural Mediation.'' \emph{American Quarterly} 37(1):71--80. \url{https://doi.org/10.2307/2712763}.}
+
+\refentry{nair}{Nair, Neeti. 2023. \emph{Hurt Sentiments: Secularism and Belonging in South Asia}. Cambridge, MA: Harvard University Press. \url{https://doi.org/10.4159/9780674292871}.}
+
+\refentry{radcliffe}{Radcliffe-Brown, A. R. 1934. ``Sanction, Social.'' Pp.\ 531--34 in \emph{Encyclopaedia of the Social Sciences}. Vol.\ 13, edited by Edwin R. A. Seligman and Alvin Johnson. New York: Macmillan. Reprinted as ``Social Sanctions'' in \emph{Structure and Function in Primitive Society} (London: Cohen \& West, 1952). \url{https://archive.org/details/bwb_C0-CGF-376}.}
+
+\refentry{willinger}{Willinger, Ulrike, Andreas Hergovich, Michaela Schmoeger, Matthias Deckert, Susanne Stoettner, Iris Bunda, Andrea Witting, Melanie Seidler, Reinhilde Moser, Stefanie Kacena, David Jaeckle, Benjamin Loader, Christian Mueller, and Eduard Auff. 2017. ``Cognitive and Emotional Demands of Black Humour Processing: The Role of Intelligence, Aggressiveness and Mood.'' \emph{Cognitive Processing} 18(2):159--67. \url{https://doi.org/10.1007/s10339-016-0789-y}.}
+\end{singlespace}
+
+%==================== 11. APPENDICES ====================
+\clearpage
+\section{11.\ APPENDICES}
+\subsection{Appendix A: The 24 Cases}
+Each case name links to its case file, which gives the full analysis and the numbered sources (section J).
+
+\begin{longtable}{@{}p{1.45in}p{1.65in}p{2.0in}p{0.85in}@{}}
+\toprule
+Case & Comedian & Joke in brief & Outcome\\
+\midrule
+\endfirsthead
+\toprule
+Case & Comedian & Joke in brief & Outcome\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\casefile{agrima_2020}{Agrima 2020} & Agrima Joshua & Statue project hype & Both\\
+\casefile{bharti_2022}{Bharti 2022} & Bharti Singh & Beards and moustaches (TV) & Legal\\
+\casefile{faruqui_2024}{Faruqui 2024} & Munawar Faruqui & Crowd work about Konkani people & Extra-legal\\
+\casefile{fernandes_2024}{Fernandes 2024} & Daniel Fernandes & A Jain practice at Bakrid & Extra-legal\\
+\casefile{fernandes_2025}{Fernandes 2025} & Daniel Fernandes & Ministers after Pahalgam & Online only\\
+\casefile{jain_univ_2023}{Jain University 2023} & Jain University students & Skit on Ambedkar and Dalits & Legal\\
+\casefile{kamra_2018}{Kamra 2018} & Kunal Kamra & Government and patriotism & Legal\\
+\casefile{kamra_2025}{Kamra 2025} & Kunal Kamra & Song on Eknath Shinde & Both\\
+\casefile{kapil_2024}{Kapil 2024} & Kapil Sharma & Atlee's looks (TV) & Online only\\
+\casefile{katikala_2026}{Katikala 2026} & Anudeep Katikala & Pawan Kalyan's marriages & Both\\
+\casefile{latent_2025}{Latent 2025} & \emph{India's Got Latent} panel & Parents and sex & Both\\
+\casefile{mohanraj_2026}{Mohanraj 2026} & Aishwarya Mohanraj & Her mother and a newborn son & Online only\\
+\casefile{more_2025}{More 2025} & Pranit More & Roast of actor Veer Pahariya & Extra-legal\\
+\casefile{more_2026}{More 2026} & Pranit More & Crowd work about a date & Legal\\
+\casefile{munawar_2021}{Munawar 2021} & Munawar Faruqui & Alleged jokes on deities & Both\\
+\casefile{parithabangal_2025}{Parithabangal 2025} & Parithabangal (Gopi and Sudhakar) & Sketch on a caste killing & Online only\\
+\casefile{raina_2026}{Raina 2026} & Samay Raina, Sharon Verma & Regional roast; the Pandit exodus & Online only\\
+\casefile{raina_sma_2025}{Raina SMA 2025} & Samay Raina & A baby with spinal muscular atrophy & Legal\\
+\casefile{rangeela_2021}{Rangeela 2021} & Shyam Rangeela & Imitation of the PM on fuel prices & Online only\\
+\casefile{sachdeva_2025}{Sachdeva 2025} & Swati Sachdeva & Her mother finds a vibrator & Online only\\
+\casefile{sarat_2026}{Sarat 2026} & Sarat & Andhra Pradesh's leaders & Extra-legal\\
+\casefile{shah_2021}{Shah 2021} & Neville Shah & Reservation and a doctor's limp & Online only\\
+\casefile{virdas_2021}{Vir Das 2021} & Vir Das & ``Two Indias'' & Both\\
+\casefile{virli_2026}{Virli 2026} & Madhur Virli & Rape and murder & Legal\\
+\end{longtable}
+
+\clearpage
+\subsection{Appendix B: Mid-Semester Proposal}
+The mid-semester proposal is reproduced below.
+
+\begin{center}
+\vspace{1em}
+{\large\bfseries How Online Outrage Against Indian Dark Comedy Escalates\par}
+\vspace{0.4em}
+Team K\\
+Sri Pranavadarsh Tadepalli (2024102028) \quad Somisetty Venkata Sai Yogansh (2024101006)\\
+Siddhant Gudwani (2024102042) \quad Havish Balaga (2024101092)
+\end{center}
+
+\noindent\emph{Abstract}
+
+Standup comedy works because of an unspoken, secretive deal. Audience in a club laugh at dark, taboo jokes without taking any offense. The dealbreaker is, the moment a clip goes viral, it reaches people who never agreed to it. But not every joke that breaks the deal results in the same kind of trouble. The following project studies what kind of friction dark comedy generates in Indian societies, why and which topics (religion, caste, gender, political identity, personal trauma) provoke sharp reaction and which pass with little notice. We also analyze whether that friction stays cultural or pulls in the state by invoking legal channels, or escalates into threats and forced cancellations by religious or political groups acting outside legal channels. By studying and analyzing comments from few major comic controversies, we try to identify the topics and the forms which causes friction instead of assuming every controversy is the same. We also test if the backlash online is genuine and has a real cause or is just a trick for fame, propaganda or fear mongering.
+
+\vspace{0.8em}
+\noindent\emph{1. Introduction}
+
+\noindent\textbf{Interests.} We deal with a puzzle that is the intersection of humor, technology and moral conscience of why a joke that doesn't offend the audience inside a comedy club can, which when uploaded can create a huge backlash, provoke an FIR, a boycotted venue, threats against the comedian or a community and a mob outside a theatre. Indian standup comedy has evolved at rapid pace in the last decade along with its reach. We are interested in what happens to a joke once it leaves that room. We deal with how an audience that never agreed to the club's unwritten rules of dark humor reacts to material built for a generic crowd.
+
+\textbf{Curiosity.} What interested us in this topic were the sheer controversies stirred from dark or edgy jokes in Indian comedy can be. This was not a personal impression rather something visible in how differently contemporary incidents were treated. In an episode of ``The great Indian Kapil Show'' during December 2024, the host's remarks about the director Atlee's skin tone spiked up a stir in the media from allegations of racial discrimination and criticism with no proper FIR or court case or a cancelled show. Whereas, Munawar Faruqui's January 2021 show in Indore never received that huge of a backlash. A political groups complaint that he had insulted Hindu Gods led to an arrest of 5 people including him before he had performed a single joke and spent roughly a month in jail.
+
+Later that year, his separate Mumbai show was cancelled after another religious right-wing group threatened to burndown the venue. Of all Vir Das 2021 monologue ``I come from two Indias'' sits at a similar extreme. It caused multiple FIRs and an effective ban on him performing in Madhya Pradesh and by his own account prohibiting him from working for two years for a show that received standing ovation in the room where it was performed.
+
+We were curious if this uneven response has any pattern --- if certain kinds of taboo constantly provoke harsher reaction than others and if the loud backlash was shared by everyone who watched in the comments or is just concentrated within a small and loud audience. It is also interesting to see how comedians respond to such controversies depending on the amount of backlash received from the public and if their responses determine how the controversy unfolds. These questions cannot be answered by opinions of a single person nor of a crowd. It requires meticulous and systematic analysis of reactions of the people at a much massive scale than when hand managed by any single reader alongside a study comparing the reactions online to what ordinary viewers say offline.
+
+\textbf{Broad Field of Study.} The project relates to socioculture and specifically to the sociology of humor. It sees jokes and joking as a socially structured practice rather than an artistic, pleasure-filled, or psychological activity. It is highly reliant on digital and media sociology, especially frame theory and the idea of ``context collapse''. Both see the development of the particular meaning and interpretation in a social context that becomes contestable when they become entangled. It also involves the sociology of deviance and moral boundary work because of the way people react to offensive comedy is essentially a negotiation of what is considered to be unacceptable and acceptable in their society. The project employs computational social science, which offers sociologists an opportunity to work with vast amounts of data available in digital form which in addition to a small survey make up a part of mixed methods approach in social research.
+
+\vspace{0.8em}
+\noindent\emph{2. Literature Review}
+
+\noindent\textbf{Different Kinds of Relevant Literature.} Our discussion is grounded in five separate streams of literature. First, the sociology of humor and the ``comic public sphere,'' according to which Indian stand-up comedy operates as an insubordinate public sphere wherein marginalized actors engage in political commentary regarding the government, along with work on how unequal access to such a platform, as well as to ``dark'' comedy, occurs within the caste hierarchy in Mumbai's comedy circuit. Second, legal-sociological studies of censorship and related literature, such as analyses of how the state utilizes the sedition laws against comedians. Third, discourse-analytical media studies, including close analyses of dark humor in Bollywood black comedies. The fourth example is that of digital sociology's explanation of ``context collapse'': how material intended to be used by a particular audience becomes unstable when it enters into an environment where there is a wider and less forgiving audience, building on earlier discussion of the role of the ``play frame'' in joking. The fifth example is the work from the methodological field of computational social science that discusses the use of computational text analysis in allowing sociologists to study cultural discourse beyond the reach of traditional qualitative coding, along with classic studies of value change among generations and the formation of public opinion.
+
+\textbf{Gaps Identified in the Existing Literature.} Comparing both these sets of scholarship highlights the following four gaps. First, scholarship in the ``comic public sphere'' tradition views the act of comedy itself as essentially a benign critique of the powers that be, presenting too rosy an image without taking into consideration instances when the comedy itself is being deployed against less powerful actors, such as trivializing trauma via crowd work, or when the reaction to the joke originates not from the state authorities but from citizens who feel outraged and, in turn, use caste privilege. Second, censorship scholarship focused on formal legal measures (sedition cases, legal processes) fails to acknowledge the more immediate and unofficial danger of vigilante justice, whereby digital outrage is utilized by religious or political organizations to threaten venues and cancel live performances. Third, there is a gap in terms of the methodological scale: discourse analysis, as conducted in existing studies, operates on scripted cultural outputs, rather than unscripted audience responses which tend to occur in massive volumes, and manual coding is simply incapable of handling such amounts of data generated by one viral video. Fourth, and most importantly from the point of view of this research project, the notion of backlash is not treated as a range which includes visible support, mocking the offended party, and the comedian's own response, but simply as a homogeneous category; moreover, none of the studies listed above verifies whether or not backlash observed in a controversy's comments section is truly representative of the opinions of the overall viewing audience.
+
+\textbf{Which Gaps We Plan to Pursue.} The second, third, and fourth gaps will thus serve as the core of this project, whereas the first gap --- the caste- and inequality-inflected critique of the ``comic public sphere'' --- will serve as a valuable context rather than the subject of direct study, where our data allows us to make the two separate from each other. In more concrete terms, this implies that our project will (a) explore the entire range of reactions from the audience toward controversies involving dark comedy in India rather than take their homogeneity for granted, (b) explore why some controversies trigger state-based legal action (police complaints, sedition/public order cases, litigation), non-state-based vigilante action (intimidation on the grounds, or cancellation of the performance organized by religious and political organizations), both, or none of these actions, and treat them as separate types of friction that need explanation rather than steps in an escalatory process, and (c) test the representativeness of online reactions against our own original survey of regular moviegoers. Because even large digital corpora must be verified against the theoretical construct they are meant to assess, we will develop our coding categories from qualitative coding of a smaller stratified sample, and only then proceed to scaling up the analysis by means of computational techniques --- multilingual sentence embeddings and classification using the categories coded by humans --- for we cannot just take for granted that mere presence of certain keywords identified as such by keyword dictionaries means what the labels on those dictionaries indicate. We will try to make our comparisons clear by drawing our comments primarily from one platform (YouTube), not from multiple platforms with quite distinct user cultures; news reports and official statements will serve as context to reconstruct each incident, but will not become a part of the corpus of comments.
+
+\vspace{0.8em}
+\noindent\emph{3. Research Questions}
+
+Each question below emerges directly from a gap identified in the literature review above.
+
+\textbf{RQ1 (Spectrum of Reaction and Contested Boundaries).} If a clip of a dark comedy undergoes context collapse in India, then what is the range of digital audience responses to it, from support, through mockery, backlash, to even the comic's response, and how do different forms of taboo (religious, caste, gendered, personal) affect the nature of the reaction? Instead of trying to use computational clustering alone to determine how a scale of offense can be created for different forms of taboo, the intensity of the reaction to the clips will be coded qualitatively for some samples of reactions, while using clustering techniques to identify common themes within the larger corpus. This is the response to the fourth gap, which views backlash as one-dimensional.
+
+\textbf{RQ2 (Forms of Friction and the Role of the State).} Where cultural critiques of a comedy video snippet move beyond discussion in the comments section, in what form does the ensuing conflict emerge --- either as a formal process through legal action, supported or facilitated by the state (police complaints, sedition or public order charges, legal suits), or as a process outside of the law, undertaken by non-state actors such as religious or political organizations --- and for what reasons does a particular controversy elicit a certain response, both kinds of responses, or neither? This speaks directly to the second gap, namely the overwhelming emphasis in the literature on formal legal processes undertaken by states, in contrast with vigilante activity outside of the law.
+
+\textbf{RQ3 (Representativeness of Outrage).} How much of the opposition seen on comment threads is representative of the larger sentiments of the general population and how much is an indication of a very vocal but narrow subset of users, and how does this image compare with that of normal offline viewers who are surveyed about their opinions? This addresses the third and fourth gaps by using a computational approach together with an external validation.
+
+\textbf{Why These Questions Are Sociological.} However, all three research questions can be seen as questions related to how societies perform the work of maintaining and renegotiating moral boundaries, not questions of individual psychology or technological mechanisms. RQ1 is related to symbolic boundary-making: the socially patterned way in which a group designates certain topics as more sacred than other topics, and therefore more dangerous for humor. RQ2 is related to how society deals with cultural offense, channeling it into formal and informal mechanisms of social control. It is also related to sociological studies of moral panics (usually based on state and media reaction) and Durkheim's claim that a perception of a violation of the sacred leads to the creation of collective solidarity, even without any state action. Finally, RQ3 can be understood in the light of studies of public opinion and the ``spiral of silence.'' Does a small but active group of people manage to create an illusion of a consensus in the society, preventing others from voicing their opinion?
+
+\vspace{0.8em}
+\noindent\emph{4. Possible Contributions}
+
+\noindent\textbf{Contemporary Society.} A map indicating which taboos spark the most hostility, and how rapidly the hostility turns into a threat of legal or physical violence, provides comedians, venues, and platforms with the foundation to evaluate the risk prior to, rather than after, a scandal breaks out. Furthermore, by examining whether there is widespread outrage on the internet or a minority of vocal users creating the outrage, this project also touches upon the live public discussion around content moderation and governance of platforms: if the outrage is created only by a small number of highly active users, this matters when considering how platform policy and policymakers should take the comment section sentiments into account when deciding to remove posts or investigate further. The project also provides empirical input into the debate in India regarding balancing artistic freedom with religious or cultural sensitivities, which is usually done based on anecdotes and selective outrage.
+
+\textbf{Existing Literature.} The present project builds upon the idea of a ``comic public sphere'' in two key ways. First, it incorporates caste-specific access to dark material to provide a theoretical basis for why the backlash was driven by ordinary citizens, not the state apparatus as postulated by the authors. Second, it bridges the conceptual gap between the formal-legal focus of existing censorship studies and the extra-legal vigilantism found in the previous section, providing a systematic basis for how the latter practice emerges from the former. Furthermore, this study expands upon discourse-analytic work on Indian comedy by shifting the analytical locus from finished works to large-scale audience reactions, thus engaging with methods from computational sociology. Finally, by combining the computational analysis of the comments with the results of an original survey, the project addresses a key limitation of existing analyses of context collapse on social media, offering a new mixed-methods research design for investigators in other jurisdictions.
+
+\textbf{Sociological Theory.} At the level this project extends frame analysis and the concept of context collapse into a non-Western setting that is shaped by religious hierarchy and caste. In this setting comedy's protective ``play frame'' comes into conflict with boundaries that differ from those described in Western studies. The project refines panic theory for the platform era by distinguishing a state-driven legal response from non-state vigilante mobilization treating them as two separate forms of social control rather than merging all strong reactions into one undifferentiated ``panic.'' The project also examines the ``spiral of silence'' and elite-versus-mass opinion theory using evidence testing whether digital consensus truly mirrors real social consensus. Finally the project adds a contribution to the sociology of humor and moral boundary-work by inductively mapping which cultural taboos current Indian society regards, as most sacred rather than assuming them in advance.
+
+\end{document}
